@@ -1,3 +1,4 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- Sustituir por URLs absolutas del dominio real antes de publicar. -->
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" />
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <!-- Vista privada: se generará al activar la publicación definitiva. -->
+</urlset>

@@ -1,20 +1,23 @@
 window.FQ = {
-  "email": "",
-  "whatsapp": "",
-  "linkedin": "",
+  "email": "fernandoquinteroprofesional@gmail.com",
+  "whatsapp": "34652337340",
+  "linkedin": "https://www.linkedin.com/in/fquinteroprof/",
   "instagram": "",
   "github": "https://github.com/Quintero4",
   "domain": "",
   "formEndpoint": "",
   "portrait": "",
-  "clientPreview": {"desktop": "", "mobile": ""},
+  "clientPreview": {
+    "desktop": "",
+    "mobile": ""
+  },
   "testimonial": null,
   "legal": {
     "name": "Fernando Quintero",
     "nif": "",
     "address": "",
     "retention": "",
-    "processors": "",
+    "processors": "Pendiente de confirmar el dominio y proveedor de alojamiento definitivos.",
     "reviewed": false,
     "portfolioAuthorized": false
   },
@@ -57,5 +60,7 @@ window.FQ = {
     }
   ],
   "renewal": 39.9,
-  "maintenance": 89.9
+  "maintenance": 89.9,
+  "analyticsId": "",
+  "cardQrTarget": "https://wa.me/34652337340"
 };

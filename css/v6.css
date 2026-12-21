@@ -1,0 +1,30 @@
+/* V6 — focused search content, privacy and digital identity. */
+.v6-sector{max-width:920px;margin:auto;padding:75px 24px;text-align:center}
+.v6-sector h2{font-size:clamp(38px,6.1vw,68px);margin-bottom:20px}
+.v6-sector p{max-width:620px;margin:0 auto 22px;font-size:17px}
+.v6-list{display:flex;flex-direction:column;max-width:660px;margin:24px auto;text-align:center;gap:12px}
+.v6-list a{display:block;text-decoration:none;padding:22px;border:1px solid var(--line);border-radius:24px;color:var(--ink);background:var(--surface);transition:transform .25s,border-color .25s}
+.v6-list a:hover{border-color:var(--accent);transform:translateY(-3px)}
+.v6-list strong{display:block;font-size:22px;letter-spacing:-.04em;margin-bottom:8px}.v6-list span{font-size:16px;color:var(--muted)}
+.v6-faq{max-width:650px;margin:auto}.v6-faq details{border-bottom:1px solid var(--line);padding:16px 0}.v6-faq summary{font-weight:600;cursor:pointer}.v6-faq p{margin:12px auto}
+.v6-feature{max-width:850px;margin:25px auto;overflow:hidden;border-radius:26px;background:var(--soft);padding:30px}
+.v6-feature img{width:100%;height:auto;display:block;border-radius:12px}
+.v6-card-section{max-width:640px;margin:auto}
+.v6-card-section img{display:block;width:min(460px,100%);height:auto;margin:20px auto;border-radius:24px;box-shadow:0 12px 40px #0002}
+.contact-card-page .pagehead h1{font-size:clamp(52px,9vw,100px)}
+.contact-links{display:flex;flex-direction:column;align-items:center;gap:12px;max-width:440px;margin:26px auto}
+.contact-links .button{width:min(360px,100%);text-align:center}
+.v6-card-note{color:var(--muted);max-width:550px;margin:15px auto;font-size:15px}
+.v6-privacy-panel{max-width:660px;margin:30px auto;padding:24px;background:var(--surface);border:1px solid var(--line);border-radius:24px}
+.v6-privacy-panel .button{margin:10px auto 0}
+#fq-cookie-banner{position:fixed;inset:auto 12px 12px;z-index:90;max-width:680px;margin:auto;background:var(--surface);color:var(--ink);border:1px solid var(--line);padding:22px;border-radius:20px;box-shadow:0 8px 40px #0002;text-align:center}
+#fq-cookie-banner h2{font-size:26px;letter-spacing:-.03em;margin:0 0 8px}#fq-cookie-banner p{max-width:55ch;margin:0 auto 14px;font-size:15px}
+.cookie-buttons{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}.cookie-buttons button{flex:1 1 155px;max-width:220px}
+#fq-cookie-banner[hidden]{display:none}
+@media(max-width:600px){.v6-sector{padding:48px 20px}.v6-feature{padding:15px}.v6-list a{padding:18px}}
+.contact-card-page .pagehead{padding-top:48px;padding-bottom:15px}
+.contact-card-page .v6-card-section{padding:0 20px 60px}
+.contact-card-page .v6-card-section img{margin:12px auto;width:min(410px,100%)}
+.v6-sector .control-group{padding:25px 0;border-top:1px solid var(--line);max-width:660px;margin:auto}
+.v6-sector .control-group h3{font-size:clamp(28px,4vw,47px);margin:0 auto 15px}
+.v6-sector .control-group p{margin:0 auto}

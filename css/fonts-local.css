@@ -1,0 +1,15 @@
+@font-face{font-family:'Space Grotesk';src:url('../assets/fonts/space-grotesk-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('../assets/fonts/space-grotesk-700-normal.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../assets/fonts/dm-sans-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../assets/fonts/dm-sans-400-italic.woff') format('woff');font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../assets/fonts/dm-sans-700-normal.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'DM Sans';src:url('../assets/fonts/dm-sans-700-italic.woff') format('woff');font-style:italic;font-weight:700;font-display:swap}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Manrope';src:url('../assets/fonts/manrope-700-normal.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../assets/fonts/playfair-display-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../assets/fonts/playfair-display-400-italic.woff') format('woff');font-style:italic;font-weight:400;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../assets/fonts/playfair-display-700-normal.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'Playfair Display';src:url('../assets/fonts/playfair-display-700-italic.woff') format('woff');font-style:italic;font-weight:700;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('../assets/fonts/barlow-condensed-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}
+@font-face{font-family:'Barlow Condensed';src:url('../assets/fonts/barlow-condensed-700-normal.woff') format('woff');font-style:normal;font-weight:700;font-display:swap}
+@font-face{font-family:'DM Mono';src:url('../assets/fonts/dm-mono-400-normal.woff') format('woff');font-style:normal;font-weight:400;font-display:swap}

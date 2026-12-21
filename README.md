@@ -1,3 +1,32 @@
+# FQ STUDIO — Versión 4.0
+
+Versión 3 conservada. Se añade la página independiente `disena-tu-web.html`, accesible desde el menú y desde Servicios en la portada. Esta es solo la estructura inicial, sin implementar todavía el editor o sus funciones. `css/v4.css` contiene sus estilos.
+
+---
+
+# FQ STUDIO — Versión 3.0 · Tinta viva
+
+Portfolio de Fernando Quintero con identidad editorial centrada, una columna y una marca generativa que se descompone y reconstruye en Canvas. Sin frameworks ni compilación.
+
+## Abrir la web
+
+Descomprime el ZIP y abre la carpeta con VS Code. Usa Live Server desde index.html o ejecuta `python -m http.server 8000` y visita http://localhost:8000. Puedes llevar todos los archivos estáticos a la raíz de tu repositorio de GitHub Pages.
+
+## Código de la versión 3
+
+- index.html: portada vertical y exposición de proyectos.
+- css/v3.css: identidad visual, menú centrado y adaptación a móvil.
+- css/styles.css: estilos base para componentes y páginas heredadas.
+- js/ink.js: monograma FQ interactivo, transformación generativa y cambio de captura ordenador/móvil.
+- js/config.js: configuración comercial, datos de contacto y publicación.
+- assets/projects y assets/previews: demostraciones y capturas originales.
+
+La página de inicio, el catálogo, el configurador de presupuestos, la galería y las páginas de información siguen una composición centrada. Las demostraciones originales conservan sus propios diseños.
+
+Antes de publicar comercialmente, configura los datos reales de contacto y revisa la autorización del caso, el alcance comercial y los textos legales. El formulario no envía mensajes sin configurar un canal real. La documentación original se conserva debajo como referencia de las funcionalidades heredadas.
+
+---
+
 # FQ Studio — versión 3.1
 
 Portfolio completo en HTML, CSS y JavaScript, sin framework ni compilación obligatoria. Mantiene la identidad editorial azul, la cinta SVG animada, el modo claro/oscuro y las tres demostraciones originales. La versión reúne en una sola carpeta los archivos individuales más recientes enviados por Fernando y las mejoras comerciales.
@@ -67,3 +96,73 @@ Documentación: https://help.formspree.io/es/articles/building-your-form/submit-
 `index.html`, `proyectos.html`, `caso-cristina.html`, `catalogo.html`, `resumen.html`, `presupuesto.html`, `condiciones.html`, `privacidad.html`, `aviso-legal.html`, `404.html`; `css/styles.css`; `js/config.js`, `main.js`, `prices.js`, `catalogo.js`, `presupuesto.js`; `assets/projects` (demos); `assets/previews` (capturas); `robots.txt`, `sitemap.xml`, `preparar-publicacion.mjs`.
 
 Nota de propiedad intelectual: que no se entreguen archivos fuente como entregable ordinario no impide que un navegador consulte el HTML/CSS/JS publicado. Las licencias de terceros se respetan y la entrega excepcional no equivale por sí sola a una cesión ilimitada de derechos.
+
+## Constructor de webs — Diseña tu web
+
+Abre `disena-tu-web.html` desde el sitio publicado o desde un servidor local.
+El editor tiene seis etapas, una vista previa ejecutable de 1120 y 390 píxeles y
+muestra el resultado en el editor, sin una opción de descarga de la web.
+
+- Marca: logo PNG (comprueba transparencia), nombre, título y descripción.
+- Estilo: seis paletas, colores personalizados, fondos sólidos/degradados/fotográficos y seis familias tipográficas.
+- Tarjetas: nueve estilos, hasta ocho tarjetas, edición de contenido y sección opcional.
+- Imágenes: biblioteca local de hasta diez archivos PNG, JPG o WebP; portada, fondo y galería vertical, cuadrícula o carrusel.
+- Contacto: teléfono móvil, fijo o WhatsApp; correo profesional, reservas o atención al cliente; horario y dirección.
+- Resultado: vista completa dentro del editor y guardado/importación JSON.
+
+El borrador se guarda en IndexedDB del navegador. Las imágenes se redimensionan localmente y no se envían a un servidor.
+El constructor no ofrece descarga de HTML ni publicación directa; los borradores JSON permiten continuar editando.
+Los enlaces de contacto son enlaces directos; no hay un formulario con backend.
+
+## Versión 5.0
+
+Edición independiente de la versión 4. Conserva todos los proyectos, tarifas,
+configurador de presupuesto y constructor de páginas web. Incorpora una portada
+de partículas con cuatro ambientes y transformación interactiva, un escaparate
+de proyectos con pestañas accesibles y controles escritorio/móvil, una escena
+visual del constructor con tres ejemplos y animaciones de entrada y scroll que
+respetan la preferencia de movimiento reducido. No utiliza recursos de Google Store.
+El contacto sigue en modo prueba hasta configurar los datos reales en js/config.js.
+
+### Apertura audiovisual del constructor
+`disena-tu-web.html` incluye una pieza de 12 segundos en bucle sin sonido,
+compuesta con capturas de las demostraciones de FQ STUDIO. Hay una versión
+horizontal y otra vertical, elegidas por tamaño de pantalla, con pausa manual
+y pausa automática cuando sale de la pantalla; la preferencia de movimiento
+reducido desactiva la reproducción automática. Los MP4 y pósteres se encuentran
+en `assets/motion/`. No se añade ninguna opción de descarga HTML.
+
+## Versión 6.0 — preparación de lanzamiento
+
+La V6 conserva el constructor y la identidad de V5; incorpora tres páginas específicas
+de servicio, metadatos de buscadores y redes, JSON-LD con datos reales de marca, tarjeta
+digital de Fernando Quintero, QR personalizado, fuentes locales con licencias OFL,
+política de cookies/almacenamiento y analítica GA4 opcional con consentimiento previo.
+
+**Repositorio previsto:** https://github.com/Quintero4/Fq_Studio. Conecta ese repositorio
+en Cloudflare Pages; usa configuración estática, sin comando de compilación y el directorio
+que contenga index.html como salida. El repositorio de GitHub no es la URL pública:
+introduce el dominio real de Cloudflare Pages o personalizado al finalizar.
+
+1. Completa js/config.js con correo comercial, WhatsApp internacional si procede, datos
+legales reales y proveedores confirmados. Revisa la autorización del proyecto real.
+2. Opcional: configura analyticsId con tu propiedad GA4 (G-...). Si queda vacío, no se
+carga analítica, ni se solicita consentimiento para medición que no existe.
+3. Ejecuta `node preparar-publicacion.mjs --public https://tu-dominio-real/`. El script
+comprueba los campos esenciales, genera canónicas, sitemap.xml, robots.txt, JSON-LD y
+metadatos sociales para las URL definitivas. Sin esta operación se mantienen noindex y
+el bloqueo del rastreo de la vista privada. El sitemap debe estar en el dominio final,
+y robots.txt en su raíz.
+4. Si deseas que el QR lleve a la página tarjeta.html, pide regenerar la imagen con el
+dominio final. El QR actual dirige directamente a WhatsApp comercial del titular.
+La descarga de la imagen de tarjeta no es una descarga del código HTML.
+5. Verifica dominio y propiedad en Google Search Console y envía el sitemap. Comprueba
+también Bing Webmaster Tools. La visibilidad no garantiza una posición concreta.
+6. robots.txt permite los rastreadores de búsqueda de Google, ChatGPT y Claude una vez
+activado el modo público; GPTBot y ClaudeBot se bloquean por defecto para entrenamiento.
+Google-Extended se permite para fundamentación en Gemini y posible entrenamiento: si no
+quieres ese uso, puedes bloquearlo sabiendo que afecta a esa fundamentación fuera de
+Google Search. No es un factor de posicionamiento. llms.txt es orientativo y no garantiza
+que ningún asistente lo utilice.
+7. Revisa las políticas legales, el registro de almacenamiento y el proveedor definitivo
+antes de lanzar. El formulario permite preparar un correo a la dirección comercial; el envío directo seguirá pendiente hasta configurar un endpoint. El chat por WhatsApp utiliza el número comercial real. No se inventan datos, reseñas ni garantías de posicionamiento.

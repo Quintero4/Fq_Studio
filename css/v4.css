@@ -1,0 +1,7 @@
+/* FQ STUDIO V4: punto de partida para el futuro diseñador web. */
+.design-page .design-stage{min-height:calc(80svh - 84px);display:flex;flex-direction:column;justify-content:center;align-items:center;padding-block:65px;box-sizing:border-box}
+.design-page .design-stage h1{font-size:clamp(62px,10.5vw,150px);margin:0 auto 26px;line-height:.96;letter-spacing:-.04em}
+.design-page .design-stage .intro{max-width:440px;margin:0 auto 18px}
+.design-page .design-stage .line-action{margin-top:20px}
+.links .design-nav{font-weight:700;color:var(--accent)}
+@media(max-width:600px){.design-page .design-stage{min-height:calc(75svh - 70px);padding-inline:22px;padding-block:50px}.design-page .design-stage h1{font-size:clamp(53px,14vw,76px)}}
