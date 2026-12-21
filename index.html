@@ -44,8 +44,8 @@
 <section class="exhibition centered" aria-label="Proyectos seleccionados">
 <h2 class="gallery-heading">Diseño en acción.</h2>
 <p class="intro">Explora cada proyecto y descubre su lenguaje visual.</p>
-<div class="project-tabs" role="tablist" aria-label="Seleccionar proyecto"><button id="tab-project-0" role="tab" aria-selected="true" aria-controls="project-0">Cristina Ceccarelli</button><button id="tab-project-4" role="tab" aria-selected="false" aria-controls="project-4" tabindex="-1">Mayte Acuña</button><button id="tab-project-1" role="tab" aria-selected="false" aria-controls="project-1" tabindex="-1">Serena</button><button id="tab-project-2" role="tab" aria-selected="false" aria-controls="project-2" tabindex="-1">Movimiento</button><button id="tab-project-3" role="tab" aria-selected="false" aria-controls="project-3" tabindex="-1">Distrito 95</button></div>
-<div class="project-display"><article class="exhibit" id="project-0" role="tabpanel" aria-labelledby="tab-project-0">
+<div class="project-carousel" role="region" aria-roledescription="carrusel" aria-label="Proyectos de FQ Studio">
+<div class="project-display project-track" id="project-track" tabindex="0" aria-label="Desliza para recorrer los proyectos"><article class="exhibit" id="project-0" role="group" aria-roledescription="tarjeta">
 <p class="genre">Proyecto real · Abogacía</p>
 <h3>Cristina Ceccarelli</h3>
 <a href="caso-cristina.html" class="artwork cc-art" aria-label="Ver caso de estudio Cristina Ceccarelli"><span class="cc-letters">CC</span><span class="cc-logo">Cristina Ceccarelli.<small>ABOGADA</small></span></a>
@@ -53,14 +53,14 @@
 <a class="line-action" href="caso-cristina.html">Conocer el proyecto</a>
 <a class="quiet" href="https://ceccarelliabogada.com" target="_blank" rel="noopener">Visitar la web real</a>
 </article>
-<article class="exhibit" id="project-4" role="tabpanel" aria-labelledby="tab-project-4" hidden>
+<article class="exhibit" id="project-4" role="group" aria-roledescription="tarjeta">
 <p class="genre">Proyecto real · Dietética y nutrición</p>
 <h3>Mayte Acuña</h3>
 <a href="https://mayte-acuna.fquintero-prof.workers.dev/" target="_blank" rel="noopener noreferrer" class="artwork mayte-art" aria-label="Visitar la web de Mayte Acuña, dietética y nutrición"><span class="mayte-monogram" aria-hidden="true">ma.</span><span class="mayte-wordmark">Mayte Acuña<small>DIETÉTICA Y NUTRICIÓN</small></span></a>
 <p class="project-description">Una web de consulta nutricional con una identidad natural y cercana, presentación de servicios, ideas de comidas y un acceso para pacientes.</p>
 <a class="line-action" href="https://mayte-acuna.fquintero-prof.workers.dev/" target="_blank" rel="noopener noreferrer">Visitar la web real</a>
 </article>
-<article class="exhibit" id="project-1" role="tabpanel" aria-labelledby="tab-project-1" hidden>
+<article class="exhibit" id="project-1" role="group" aria-roledescription="tarjeta">
 <p class="genre">Concepto demostrativo · Psicología</p>
 <h3>Serena</h3>
 <div class="artwork image-art sage"><a href="assets/projects/psicologia.html" target="_blank" rel="noopener"><img src="assets/previews/serena-desktop.webp" data-desktop="assets/previews/serena-desktop.webp" data-mobile="assets/previews/serena-mobile.webp" alt="Captura del concepto web Serena" loading="lazy"></a></div>
@@ -68,7 +68,7 @@
 <p class="project-description">Una propuesta digital tranquila y cercana, diseñada para hacer más fácil el primer contacto.</p>
 <a class="line-action" href="assets/projects/psicologia.html" target="_blank" rel="noopener">Explorar demostración</a>
 </article>
-<article class="exhibit" id="project-2" role="tabpanel" aria-labelledby="tab-project-2" hidden>
+<article class="exhibit" id="project-2" role="group" aria-roledescription="tarjeta">
 <p class="genre">Concepto demostrativo · Fisioterapia</p>
 <h3>Movimiento</h3>
 <div class="artwork image-art ocean"><a href="assets/projects/fisioterapia.html" target="_blank" rel="noopener"><img src="assets/previews/movimiento-desktop.webp" data-desktop="assets/previews/movimiento-desktop.webp" data-mobile="assets/previews/movimiento-mobile.webp" alt="Captura del concepto web Movimiento" loading="lazy"></a></div>
@@ -76,7 +76,7 @@
 <p class="project-description">Un diseño que pone el bienestar y la facilidad de navegación en el centro de la experiencia.</p>
 <a class="line-action" href="assets/projects/fisioterapia.html" target="_blank" rel="noopener">Explorar demostración</a>
 </article>
-<article class="exhibit" id="project-3" role="tabpanel" aria-labelledby="tab-project-3" hidden>
+<article class="exhibit" id="project-3" role="group" aria-roledescription="tarjeta">
 <p class="genre">Concepto demostrativo · Barbería</p>
 <h3>Distrito 95</h3>
 <div class="artwork image-art charcoal"><a href="assets/projects/consultoria.html" target="_blank" rel="noopener"><img src="assets/previews/distrito-desktop.webp" data-desktop="assets/previews/distrito-desktop.webp" data-mobile="assets/previews/distrito-mobile.webp" alt="Captura del concepto web Distrito 95" loading="lazy"></a></div>
@@ -85,6 +85,14 @@
 <a class="line-action" href="assets/projects/consultoria.html" target="_blank" rel="noopener">Explorar demostración</a>
 </article>
 </div>
+<div class="project-carousel-controls" hidden>
+<button type="button" class="project-arrow" data-project-prev aria-label="Proyecto anterior">‹</button>
+<div class="project-dots" role="group" aria-label="Seleccionar proyecto"></div>
+<button type="button" class="project-arrow" data-project-next aria-label="Proyecto siguiente">›</button>
+<button type="button" class="project-play" data-project-play aria-label="Pausar reproducción automática">Pausar</button>
+</div>
+</div>
+<a class="line-action project-all" href="proyectos.html">Ver todos los proyectos</a>
 <p class="quiet">Serena, Movimiento y Distrito 95 son demostraciones ficticias navegables.</p>
 </section>
 <section class="builder-feature centered" id="disena">
@@ -125,4 +133,4 @@
 </section>
 <section class="contact-centered centered" id="contacto"><p class="overline">Tu próxima web</p><h2>Hagamos<br><em>algo distinto.</em></h2><p class="intro">Cuéntame lo que tienes en mente. No hace falta que sepas por dónde empezar.</p><a class="button main-action" href="presupuesto.html">Configurar presupuesto</a><a class="line-action" href="https://www.linkedin.com/in/fquinteroprof/" target="_blank" rel="noopener">Contactar en LinkedIn</a><div id="contactChannels" class="actions" hidden></div>
 <form class="card" id="contactForm"><div class="field"><label for="name">Nombre</label><input autocomplete="name" id="name" maxlength="120" name="name" required=""/></div><div class="field"><label for="email">Correo</label><input autocomplete="email" id="email" maxlength="254" name="email" required="" type="email"/></div><div class="field"><label for="message">Tu proyecto</label><textarea id="message" maxlength="3000" name="message" required=""></textarea></div><label class="option"><input name="privacy_read" required="" type="checkbox" value="yes"/> <span>He leído la <a href="privacidad.html">información de privacidad</a>.</span></label><div aria-hidden="true" class="honeypot"><label>Dejar vacío<input autocomplete="off" name="_gotcha" tabindex="-1" type="text"/></label></div><button class="button" type="submit">Enviar consulta ↗</button><p class="status" id="contactStatus" role="status"></p><small>Si el envío directo no está configurado, podrás preparar un correo o copiar tu consulta.</small></form></section>
-</main><div id="footer"></div><script src="js/config.js"></script><script src="js/main.js"></script><script src="js/privacy-controls.js"></script><script src="js/prices.js"></script><script src="js/ink.js"></script><script src="js/v5.js"></script></body></html>
+</main><div id="footer"></div><script src="js/config.js"></script><script src="js/main.js"></script><script src="js/privacy-controls.js"></script><script src="js/prices.js"></script><script src="js/ink.js"></script><script src="js/v5.js"></script><script src="js/project-carousel.js"></script></body></html>

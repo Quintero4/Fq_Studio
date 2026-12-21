@@ -8,15 +8,6 @@ $$('.finish-picker button').forEach(button=>button.addEventListener('click',()=>
  object.dataset.finish=finish;$('#finish-name').textContent=finishNames[finish];
  $$('.finish-picker button').forEach(b=>b.setAttribute('aria-pressed',String(b===button)));
 }));
-const tabs=$$('.project-tabs [role=tab]');
-function selectProject(index,focus=false){
- tabs.forEach((tab,i)=>{
- const active=i===index,panel=document.getElementById(tab.getAttribute('aria-controls'));
- tab.setAttribute('aria-selected',String(active));tab.tabIndex=active?0:-1;panel.hidden=!active;
- if(active){panel.classList.remove('panel-animate');void panel.offsetWidth;panel.classList.add('panel-animate')}
- });if(focus)tabs[index].focus();
-}
-tabs.forEach((tab,i)=>{tab.addEventListener('click',()=>selectProject(i));tab.addEventListener('keydown',e=>{let n=i;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();selectProject(n,true)})});
 const demoNames={serena:'Serena',movimiento:'Movimiento',distrito:'Distrito 95'};
 $$('.demo-picker button').forEach(button=>button.addEventListener('click',()=>{
  const key=button.dataset.demo;if(!demoNames[key])return;

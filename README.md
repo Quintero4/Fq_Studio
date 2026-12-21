@@ -169,3 +169,6 @@ antes de lanzar. El formulario permite preparar un correo a la dirección comerc
 
 ### Proyecto Mayte Acuña
 Añadido al selector de inicio y al listado de proyectos reales, con portada editorial propia y enlace a https://mayte-acuna.fquintero-prof.workers.dev/. La portada no es una captura del sitio.
+
+### Carrusel de proyectos
+La portada muestra los cinco proyectos en tarjetas desplazables horizontalmente, con avance automático cada 2 segundos mientras la sección es visible, pausa al interactuar, navegación por botones y deslizamiento táctil. Para cambiar el intervalo, modifica el valor 2000 de schedule() en js/project-carousel.js.
