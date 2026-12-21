@@ -28,3 +28,12 @@
 .v6-sector .control-group{padding:25px 0;border-top:1px solid var(--line);max-width:660px;margin:auto}
 .v6-sector .control-group h3{font-size:clamp(28px,4vw,47px);margin:0 auto 15px}
 .v6-sector .control-group p{margin:0 auto}
+
+/* Portada editorial del proyecto Mayte Acuña */
+.mayte-art{isolation:isolate;flex-direction:column;background:radial-gradient(ellipse at 42% 30%,#e6eddb,#c2d0b6);color:#293d2d;border-radius:28px}
+.mayte-monogram{font:400 clamp(130px,32vw,350px)/.8 Georgia,serif;letter-spacing:-.13em;transform:translateX(-5%);color:#708b6c55;transition:transform .45s ease,color .45s ease}
+.mayte-wordmark{position:absolute;inset-inline:12px;font:400 clamp(32px,6.1vw,76px)/1.1 Georgia,serif;letter-spacing:-.045em;color:#293d2d}
+.mayte-wordmark small{display:block;font:600 clamp(10px,1.3vw,13px)/1.5 var(--body);letter-spacing:.18em;margin-top:12px}
+.mayte-art:hover .mayte-monogram{transform:translateX(-5%) scale(1.055);color:#708b6c80}
+@media(max-width:600px){.mayte-art{border-radius:20px}.project-tabs button:last-child:nth-child(odd){grid-column:1/-1;justify-self:center;width:calc((100% - 7px)/2)}}
+@media(prefers-reduced-motion:reduce){.mayte-monogram{transition:none}.mayte-art:hover .mayte-monogram{transform:translateX(-5%)}}

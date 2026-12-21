@@ -166,3 +166,6 @@ Google Search. No es un factor de posicionamiento. llms.txt es orientativo y no 
 que ningún asistente lo utilice.
 7. Revisa las políticas legales, el registro de almacenamiento y el proveedor definitivo
 antes de lanzar. El formulario permite preparar un correo a la dirección comercial; el envío directo seguirá pendiente hasta configurar un endpoint. El chat por WhatsApp utiliza el número comercial real. No se inventan datos, reseñas ni garantías de posicionamiento.
+
+### Proyecto Mayte Acuña
+Añadido al selector de inicio y al listado de proyectos reales, con portada editorial propia y enlace a https://mayte-acuna.fquintero-prof.workers.dev/. La portada no es una captura del sitio.
