@@ -1,6 +1,6 @@
 # FQ STUDIO
 
-> Diseño y desarrollo web a medida en Sevilla por Fernando Quintero.
+> Diseño y desarrollo web a medida, presencial o en remoto por Fernando Quintero.
 
 - [index](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/)
 - [proyectos](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/proyectos.html)
@@ -8,8 +8,8 @@
 - [presupuesto](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/presupuesto.html)
 - [disena-tu-web](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/disena-tu-web.html)
 - [caso-cristina](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/caso-cristina.html)
-- [diseno-web-sevilla](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/diseno-web-sevilla.html)
-- [diseno-web-abogados](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/diseno-web-abogados.html)
+- [diseno-web-presencial-remoto](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/diseno-web-presencial-remoto.html)
+- [webs-personalizadas](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/webs-personalizadas.html)
 - [diseno-web-autonomos](https://fq-studio-v6-fernando.opaltune16384.chatgpt.site/diseno-web-autonomos.html)
 
 Archivo orientativo, sin garantía de indexación ni posición.

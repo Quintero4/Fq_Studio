@@ -62,8 +62,7 @@ Edita solo los valores entre comillas, manteniendo las comas y la sintaxis. No i
 |---|---|
 | `email` | Correo público de FQ Studio, no el de Cristina |
 | `whatsapp` | Tu número público en formato internacional, por ejemplo `34` seguido de los dígitos de tu número |
-| `linkedin`, `instagram` | URL pública de tus perfiles, opcional |
-| `github` | Ya configurado: `https://github.com/Quintero4` |
+| `linkedin`, `instagram`, `tiktok` | URL pública de tus perfiles, opcional |
 | `domain` | URL HTTPS de FQ Studio, sin ruta |
 | `formEndpoint` | Endpoint HTTPS de un formulario real que admita POST con FormData y devuelva una respuesta HTTP correcta |
 | `portrait` | Ruta `assets/fernando.webp` una vez tengas tu foto y hayas copiado el archivo; si está vacío se muestra el monograma FQ |
@@ -139,7 +138,7 @@ de servicio, metadatos de buscadores y redes, JSON-LD con datos reales de marca,
 digital de Fernando Quintero, QR personalizado, fuentes locales con licencias OFL,
 política de cookies/almacenamiento y analítica GA4 opcional con consentimiento previo.
 
-**Repositorio previsto:** https://github.com/Quintero4/Fq_Studio. Conecta ese repositorio
+**Repositorio previsto:** Conecta tu repositorio privado
 en Cloudflare Pages; usa configuración estática, sin comando de compilación y el directorio
 que contenga index.html como salida. El repositorio de GitHub no es la URL pública:
 introduce el dominio real de Cloudflare Pages o personalizado al finalizar.

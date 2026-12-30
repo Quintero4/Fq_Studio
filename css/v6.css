@@ -83,3 +83,29 @@
 .camino-art:hover>img{transform:scale(1.035)}
 .project-carousel .camino-art-name{font-size:clamp(34px,5vw,68px)}
 @media(prefers-reduced-motion:reduce){.camino-art>img{transition:none}.camino-art:hover>img{transform:none}}
+
+/* Portfolio: client identities from their approved source marks. */
+.artwork .client-logo{display:block;object-fit:contain;flex:0 1 auto;min-height:0;max-width:100%}
+.cc-art:has(.cristina-logo){gap:clamp(7px,1.1vw,15px);padding:clamp(12px,2.1vw,24px)}
+.artwork .cristina-logo{width:min(44%,205px);height:auto;max-height:58%;flex-shrink:1}
+.client-wordmark{display:block;position:relative;text-align:center;line-height:1.04}
+.cristina-wordmark{font:400 clamp(18px,3vw,34px)/1.08 Georgia,serif;color:#3f3627}
+.client-wordmark small{display:block;letter-spacing:.15em;margin-top:8px;font:700 clamp(9px,1.15vw,12px)/1.25 'DM Sans',sans-serif;letter-spacing:.15em}
+.cristina-wordmark small{color:#635943}
+.mayte-art .mayte-original-wordmark{color:#3d3436;font:700 clamp(27px,4.7vw,60px)/1.01 'Playfair Display',Georgia,serif;letter-spacing:-.055em;padding:12px}
+.mayte-original-wordmark small{font-family:'Plus Jakarta Sans','DM Sans',system-ui,sans-serif;font-size:clamp(9px,1.4vw,16px);text-transform:uppercase;letter-spacing:.15em;margin-top:7px}
+.project-carousel .mayte-original-wordmark{font-size:clamp(24px,3.8vw,48px)}
+@media(max-width:600px){.artwork .cristina-logo{width:46%;max-height:58%}.cristina-wordmark{font-size:clamp(17px,5vw,25px)}.mayte-art .mayte-original-wordmark{font-size:clamp(25px,7vw,42px)}}
+
+/* Mayte Acuña: original food photograph as the project cover. */
+.mayte-art:has(.mayte-original-wordmark){
+ background:#c2d0b6 url('../assets/identity/mayte-ensalada.webp') center 53%/cover no-repeat;
+}
+.mayte-art:has(.mayte-original-wordmark)::before{
+ content:"";position:absolute;inset:0;background:linear-gradient(180deg,#201b1610,#201b1633);pointer-events:none;
+}
+.mayte-art .mayte-original-wordmark{
+ background:rgba(250,246,242,.91);border:1px solid rgba(255,255,255,.55);
+ padding:clamp(16px,2.4vw,27px) clamp(22px,3.8vw,42px);
+ border-radius:12px;box-shadow:0 12px 32px #14130f25;max-width:90%;
+}

@@ -18,15 +18,15 @@ if(isPublic){
  if(missing.length){console.error('Completa y revisa antes de activar la indexación:',missing.join(', '));process.exit(1)}
  c.domain=base;fs.writeFileSync('js/config.js','window.FQ = '+JSON.stringify(c,null,2)+';\n');
 }
-const pages=['index.html','proyectos.html','catalogo.html','presupuesto.html','disena-tu-web.html','caso-cristina.html','diseno-web-sevilla.html','diseno-web-abogados.html','diseno-web-autonomos.html','tarjeta.html','condiciones.html','privacidad.html','cookies.html','aviso-legal.html'];
-const servicePages={'diseno-web-sevilla.html':'Diseño y desarrollo web en Sevilla','diseno-web-abogados.html':'Diseño web para abogados y despachos','diseno-web-autonomos.html':'Diseño web para autónomos y pequeñas empresas'};
+const pages=['index.html','proyectos.html','catalogo.html','presupuesto.html','disena-tu-web.html','caso-cristina.html','diseno-web-presencial-remoto.html','webs-personalizadas.html','diseno-web-autonomos.html','tarjeta.html','condiciones.html','privacidad.html','cookies.html','aviso-legal.html'];
+const servicePages={'diseno-web-presencial-remoto.html':'Diseño web presencial o en remoto','webs-personalizadas.html':'Webs personalizadas a medida','diseno-web-autonomos.html':'Diseño web para autónomos y pequeñas empresas'};
 const loc=file=>base+(file==='index.html'?'':file);
 const escape=s=>String(s??'').replace(/[&<>"']/g,v=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[v]));
 const plain=s=>s.replace(/&amp;/g,'&').replace(/&quot;/g,'"').replace(/&#39;/g,"'");
 const image=base+'assets/identity/fq-social.png';
-const org={'@type':'Organization','@id':base+'#studio',name:'FQ STUDIO',url:base,description:'Estudio independiente de diseño y desarrollo web a medida en Sevilla, dirigido por Fernando Quintero.',founder:{'@id':base+'#fernando'},logo:base+'assets/favicon.svg',sameAs:[c.github,c.linkedin,c.instagram].filter(Boolean)};
+const org={'@type':'Organization','@id':base+'#studio',name:'FQ STUDIO',url:base,description:'Estudio independiente de diseño y desarrollo web a medida, presencial o en remoto, dirigido por Fernando Quintero.',founder:{'@id':base+'#fernando'},logo:base+'assets/identity/fq-logo.webp',sameAs:[c.linkedin,c.instagram,c.tiktok].filter(Boolean)};
 if(c.email)org.email=c.email;if(c.whatsapp)org.telephone=c.whatsapp;
-const person={'@type':'Person','@id':base+'#fernando',name:'Fernando Quintero',jobTitle:'Diseñador y desarrollador web',worksFor:{'@id':base+'#studio'},sameAs:[c.linkedin,c.github].filter(Boolean)};
+const person={'@type':'Person','@id':base+'#fernando',name:'Fernando Quintero',jobTitle:'Diseñador y desarrollador web',worksFor:{'@id':base+'#studio'},sameAs:[c.linkedin,c.instagram,c.tiktok].filter(Boolean)};
 const website={'@type':'WebSite','@id':base+'#website',url:base,name:'FQ STUDIO',inLanguage:'es-ES',publisher:{'@id':base+'#studio'}};
 for(const file of pages){
  let html=fs.readFileSync(file,'utf8').replace(/<!-- FQ SEO START -->[\s\S]*?<!-- FQ SEO END -->\s*/g,'').replace(/<link\b[^>]*rel=["']canonical["'][^>]*>/gi,'');
@@ -75,6 +75,6 @@ Allow: /
 Sitemap: ${base}sitemap.xml
 `:'User-agent: *\nDisallow: /\n';
 fs.writeFileSync('robots.txt',robots);
-fs.writeFileSync('llms.txt','# FQ STUDIO\n\n> Diseño y desarrollo web a medida en Sevilla por Fernando Quintero.\n\n'+sitemapPages.filter(x=>x!=='tarjeta.html').map(x=>'- ['+x.replace('.html','')+']('+loc(x)+')').join('\n')+'\n\nArchivo orientativo, sin garantía de indexación ni posición.\n');
+fs.writeFileSync('llms.txt','# FQ STUDIO\n\n> Diseño y desarrollo web a medida, presencial o en remoto por Fernando Quintero.\n\n'+sitemapPages.filter(x=>x!=='tarjeta.html').map(x=>'- ['+x.replace('.html','')+']('+loc(x)+')').join('\n')+'\n\nArchivo orientativo, sin garantía de indexación ni posición.\n');
 console.log(isPublic?'SEO de producción preparado. Comprueba dominio, consentimiento, formulario, Search Console y QR.':'SEO de vista privada preparado. Indexación bloqueada intencionadamente hasta la publicación definitiva.');
 if(isPublic&&c.cardQrTarget!==loc('tarjeta.html'))console.warn('El QR actual dirige a '+c.cardQrTarget+'. Regénéralo si prefieres que apunte a '+loc('tarjeta.html'));
