@@ -72,3 +72,14 @@
  .project-carousel-controls{gap:7px}
 }
 @media(prefers-reduced-motion:reduce){.project-dots button::after{transition:none}}
+
+/* El Camino: portada editorial a partir de la imagen original de la demo. */
+.camino-art{isolation:isolate;background:#141714;color:#eeede6;border-radius:28px}
+.camino-art>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .65s ease}
+.camino-art::after{content:'';position:absolute;inset:0;background:linear-gradient(100deg,#101711bc,#10171155);z-index:0}
+.camino-art-name{position:relative;z-index:1;font:760 clamp(38px,7vw,90px)/.95 Arial,sans-serif;letter-spacing:-.08em;color:#eeede6;text-align:center;padding:12px}
+.camino-art-name>span{color:#dcfd66}
+.camino-art-name small{display:block;color:#eeede6;font:600 clamp(10px,1vw,13px)/1.4 var(--body);letter-spacing:.18em;margin-top:16px}
+.camino-art:hover>img{transform:scale(1.035)}
+.project-carousel .camino-art-name{font-size:clamp(34px,5vw,68px)}
+@media(prefers-reduced-motion:reduce){.camino-art>img{transition:none}.camino-art:hover>img{transform:none}}

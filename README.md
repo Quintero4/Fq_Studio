@@ -172,3 +172,6 @@ Añadido al selector de inicio y al listado de proyectos reales, con portada edi
 
 ### Carrusel de proyectos
 La portada muestra los cinco proyectos en tarjetas desplazables horizontalmente, con avance automático cada 2 segundos mientras la sección es visible, pausa al interactuar, navegación por botones y deslizamiento táctil. Para cambiar el intervalo, modifica el valor 2000 de schedule() en js/project-carousel.js.
+
+### El Camino
+Demostración integrada en el carrusel y en proyectos.html, con todos los recursos locales de la última versión (incluidos medios y sonido). Se identifica como concepto de portfolio y sus contactos ilustrativos remiten a FQ STUDIO. La demo conserva noindex y no se incluye en el sitemap de servicios reales.

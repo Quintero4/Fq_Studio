@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,follow">
+  <meta name="theme-color" content="#141714">
+  <title>El Camino — Identidad visual y diseño web</title>
+  <meta name="description" content="El Camino es un estudio conceptual de identidad visual y diseño web. Recorre siete proyectos, explora dos planes creativos y sintoniza sus piezas de diseño en movimiento.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_ES">
+  <meta property="og:site_name" content="El Camino">
+  <meta property="og:title" content="El Camino — Diseño con dirección">
+  <meta property="og:description" content="Identidad visual, diseño web y dirección de arte. Cinco paradas y siete proyectos de un estudio conceptual.">
+  <meta property="og:image" content="assets/portada.webp">
+  <meta property="og:image:alt" content="Una carretera serpentea entre montañas cubiertas de niebla.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/icono.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/portada.webp" as="image">
+  <link rel="stylesheet" href="estilo.css">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"WebSite","name":"El Camino","inLanguage":"es","description":"Portfolio conceptual de identidad visual, dirección de arte y diseño web."}
+  </script>
+  <script src="camino.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#disenos">Saltar a los proyectos</a>
+  <svg class="symbol-bank" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/></g><circle cx="17.5" cy="6.8" r="1.1" fill="currentColor"/></symbol>
+    <symbol id="tt" viewBox="0 0 24 24"><path fill="currentColor" d="M14.4 2h3c.4 2.4 1.8 4 4.1 4.4v3a8.6 8.6 0 0 1-4.1-1.3v7.5a6.1 6.1 0 1 1-6.1-6.1h1v3.2a3.1 3.1 0 1 0 2.1 2.9z"/></symbol>
+    <symbol id="sound" viewBox="0 0 24 24"><path d="M3 9v6h4l5 4V5L7 9H3zm12-1c2 2 2 6 0 8m3-11c4 4 4 10 0 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
+  <a class="fq-demo-return" href="../../../index.html#proyectos" aria-label="Volver al portfolio FQ Studio">FQ STUDIO · Demo de portfolio <span>Volver</span></a>
+  <div class="journey-progress" aria-hidden="true"><span></span></div>
+  <div class="sound-panel">
+    <button class="sound control" id="sound-toggle" type="button" aria-pressed="false" aria-label="Activar música ambiental">
+      <svg aria-hidden="true"><use href="#sound"/></svg><span>Sonido <b>OFF</b></span>
+    </button>
+    <div class="sound-volume" id="sound-volume" hidden>
+      <label for="volume">Volumen</label>
+      <input id="volume" type="range" min="0" max="100" step="1" value="85">
+      <output for="volume" id="volume-value">85 %</output>
+    </div>
+    <p class="sound-status" id="sound-status" role="status" hidden></p>
+  </div>
+  <audio id="ambient" src="assets/el-camino.mp3" preload="none" loop></audio>
+
+  <main>
+    <section class="hero stop" id="informacion" aria-labelledby="principal">
+      <div class="hero-images" aria-hidden="true">
+        <img class="hero-image current" src="assets/portada.webp" alt="" fetchpriority="high">
+        <img class="hero-image" src="assets/marea.webp" alt="">
+        <img class="hero-image" src="assets/margen.webp" alt="">
+        <img class="hero-image" src="assets/pulso.webp" alt="">
+        <img class="hero-image" src="assets/tierra.webp" alt="">
+        <img class="hero-image" src="assets/senal.webp" alt="">
+      </div>
+      <div class="hero-shade"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-main">
+          <p class="station"><span>01</span> Primera parada / Información</p>
+          <h1 id="principal">El Camino<span>.</span></h1>
+          <p class="hero-copy">Identidad visual, diseño web y dirección de arte para marcas que tienen algo propio que contar.</p>
+        </div>
+        <div class="hero-base">
+          <a class="route-link" href="#disenos"><span aria-hidden="true">↓</span>Sigue El Camino</a>
+          <div class="gallery-controls" aria-label="Galería de portada">
+            <span class="counter"><b id="slide-no">01</b> / 06</span>
+            <button type="button" id="slide-next" class="control" aria-label="Siguiente foto">→</button>
+            <button type="button" id="slide-pause" class="control" aria-label="Pausar galería">Ⅱ</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <div class="road road-out" aria-hidden="true"><canvas data-curve="out"></canvas></div>
+
+    <section id="disenos" class="stop work paper" aria-labelledby="work-title">
+      <div class="wrap">
+        <p class="station"><span>02</span> Diseños de ejemplo</p>
+        <div class="section-intro">
+          <h2 id="work-title">Diseño en<br>tránsito<span>.</span></h2>
+          <p>Siete proyectos conceptuales para explorar cómo cambia una idea al pasar del papel a la pantalla o a la calle.</p>
+        </div>
+        <div class="projects" id="projects">
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Identidad para un alojamiento costero imaginario. El azul cobalto, las formas abiertas y el papel marfil dan continuidad a la marca desde la tarjeta de bienvenida hasta la señal de cada habitación.">
+              <span class="project-image"><img src="assets/marea.webp" loading="lazy" decoding="async" alt="Papelería azul cobalto y marfil sobre una mesa de pizarra."></span>
+              <span class="project-caption"><span class="project-title">Marea</span><span class="project-category">Identidad visual</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Revista conceptual de arquitectura contemporánea. Una retícula flexible alterna páginas de lectura pausada con aperturas en rojo, pensadas para dar ritmo a cada reportaje.">
+              <span class="project-image"><img src="assets/margen.webp" loading="lazy" decoding="async" alt="Revistas de arquitectura en rojo y blanco apiladas en un estudio."></span>
+              <span class="project-caption"><span class="project-title">Margen</span><span class="project-category">Editorial</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Sistema de carteles para un festival urbano ficticio. Los bloques cambian de posición entre actividades y mantienen el programa legible desde lejos.">
+              <span class="project-image"><img src="assets/pulso.webp" loading="lazy" decoding="async" alt="Cartel verde modular sobre una pared de hormigón."></span>
+              <span class="project-caption"><span class="project-title">Pulso</span><span class="project-category">Cartelería</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Propuesta de envase para una colección de cerámica. La etiqueta identifica la serie y el tamaño y deja que las texturas del cartón y la arcilla lleven el peso visual.">
+              <span class="project-image"><img src="assets/tierra.webp" loading="lazy" decoding="async" alt="Cajas de color arcilla y crema sobre una superficie terrosa."></span>
+              <span class="project-caption"><span class="project-title">Tierra Baja</span><span class="project-category">Packaging</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Portfolio conceptual de un estudio de arquitectura. La navegación gira alrededor de las fichas de proyecto, con fotografías amplias y una lectura cómoda desde el móvil.">
+              <span class="project-image"><img src="assets/horizonte.webp" loading="lazy" decoding="async" alt="Portátil de aluminio con un portfolio monocromo abierto."></span>
+              <span class="project-caption"><span class="project-title">Horizonte</span><span class="project-category">Diseño web</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Señalización para un centro cultural ficticio. El amarillo ocre une directorios y números de planta, y el contraste ayuda a localizar cada acceso al entrar.">
+              <span class="project-image"><img src="assets/senal.webp" loading="lazy" decoding="async" alt="Señal ocre de gran formato instalada sobre una pared oscura."></span>
+              <span class="project-caption"><span class="project-title">Cota Norte</span><span class="project-category">Señalética</span></span>
+            </button>
+          </article>
+          <article class="project">
+            <button type="button" aria-haspopup="dialog" data-description="Identidad para una edición musical imaginaria. Las tramas, los reflejos violetas y el vinilo translúcido dan continuidad a la funda, la entrada y las piezas de campaña.">
+              <span class="project-image"><img src="assets/frecuencia.webp" loading="lazy" decoding="async" alt="Disco de vinilo violeta y su funda gráfica sobre una superficie oscura."></span>
+              <span class="project-caption"><span class="project-title">Frecuencia</span><span class="project-category">Dirección de arte</span></span>
+            </button>
+          </article>
+        </div>
+        <a class="route-link" href="#precios"><span aria-hidden="true">↓</span>Sigue El Camino</a>
+      </div>
+    </section>
+
+    <div class="road road-in" aria-hidden="true"><canvas data-curve="in"></canvas></div>
+
+    <section id="precios" class="stop pricing" aria-labelledby="prices-title">
+      <div class="wrap">
+        <p class="station"><span>03</span> Precios</p>
+        <div class="pricing-intro">
+          <div>
+            <h2 id="prices-title">Dos rutas<span>.</span><br>Un destino<span>.</span></h2>
+            <p>Elige cuánto terreno quieres recorrer en esta primera etapa.</p>
+          </div>
+          <button type="button" id="coin" class="coin" aria-expanded="false" aria-controls="plans">
+            <span class="coin-disc" aria-hidden="true">€</span><span class="coin-label">Ver planes</span>
+          </button>
+        </div>
+        <div id="plans" class="plans" hidden>
+          <article>
+            <p class="kicker">Identidad esencial</p>
+            <h3>Carretera secundaria</h3>
+            <p class="price">Desde <strong>490&nbsp;€</strong></p>
+            <p>Para lanzar una marca con una identidad clara y fácil de aplicar.</p>
+            <ul><li>Logotipo principal y versión secundaria</li><li>Paleta, tipografías y guía de uso breve</li><li>Una ronda de ajustes · 2–3 semanas</li></ul>
+            <a href="../../../index.html#contacto">Consultar con FQ STUDIO</a>
+          </article>
+          <article>
+            <p class="kicker">Identidad y web</p>
+            <h3>Autopista</h3>
+            <p class="price">Desde <strong>1.290&nbsp;€</strong></p>
+            <p>Para estrenar marca y web en un lanzamiento con producción prioritaria.</p>
+            <ul><li>Sistema visual y guía de marca</li><li>Landing responsive con SEO básico</li><li>Dos rondas de ajustes · 1–2 semanas</li></ul>
+            <a href="../../../index.html#contacto">Consultar con FQ STUDIO</a>
+          </article>
+          <p class="plans-note">Tarifas y plazos orientativos de esta demostración de portfolio.</p>
+        </div>
+        <noscript><p>Carretera secundaria · Identidad esencial desde 490 €. Autopista · Identidad y web desde 1.290 €. Precios orientativos.</p></noscript>
+        <a class="route-link" href="#redes"><span aria-hidden="true">↓</span>Sigue El Camino</a>
+      </div>
+    </section>
+
+    <div class="road road-out" aria-hidden="true"><canvas data-curve="out"></canvas></div>
+
+    <section id="redes" class="stop social paper" aria-labelledby="social-title">
+      <div class="wrap">
+        <p class="station"><span>04</span> Redes sociales</p>
+        <div class="social-grid">
+          <div class="social-copy">
+            <h2 id="social-title">Fuera de<br>la oficina<span>.</span></h2>
+            <p>Sintoniza nuestras redes sociales</p>
+          </div>
+          <div class="television">
+            <img class="tv-photo" src="assets/televisor.webp" alt="Televisor portátil de tubo con carcasa de color carbón" width="1000" height="668" loading="lazy" decoding="async">
+            <div class="screen" id="screen">
+              <video id="reel" muted playsinline preload="none" aria-label="Reels de diseño de Instagram y TikTok" aria-describedby="tv-instructions" tabindex="0"></video>
+              <div class="scanlines" aria-hidden="true"></div>
+              <span class="channel-number" id="channel-number" aria-hidden="true">AV</span>
+              <div class="tv-start" id="tv-start"><span>EL CAMINO</span></div>
+              <div class="tv-end" id="tv-end" hidden>
+                <svg aria-hidden="true"><use id="tv-logo" href="#ig"/></svg>
+                <span id="tv-network"></span><b>@DiseñoElCamino</b>
+              </div>
+            </div>
+          </div>
+        </div>
+        <p class="visually-hidden" id="tv-instructions">Los reels se sintonizan automáticamente. Pulsa Espacio para pausar o reanudar el vídeo.</p>
+        <a class="route-link" href="#contacto"><span aria-hidden="true">↓</span>Sigue El Camino</a>
+      </div>
+    </section>
+
+    <div class="road road-in" aria-hidden="true"><canvas data-curve="in"></canvas></div>
+
+    <section id="contacto" class="stop contact" aria-labelledby="contact-title">
+      <div class="wrap">
+        <p class="station"><span>05</span> Última parada / Contacto</p>
+        <div class="finish-line" aria-hidden="true"></div>
+        <h2 id="contact-title">Fin de trayecto<span>.</span></h2>
+        <p>¿Tienes un proyecto en mente? Cuéntanos dónde quieres llegar.</p>
+        <address>
+          <a class="email" href="../../../index.html#contacto">Contactar con FQ STUDIO</a>
+          <div class="contact-socials">
+            <a href="#redes" aria-label="Ver ejemplo de Instagram"><svg aria-hidden="true"><use href="#ig"/></svg>Instagram <span>@Diseñoelcamino</span></a>
+            <a href="#redes" aria-label="Ver ejemplo de TikTok"><svg aria-hidden="true"><use href="#tt"/></svg>TikTok <span>@Diseñoelcamino</span></a>
+          </div>
+        </address>
+        <a class="route-link" href="#informacion"><span aria-hidden="true">↑</span>Sigue El Camino desde el inicio</a>
+        <footer>
+          <span>El Camino · Proyecto de portfolio</span>
+          <div><button type="button" data-legal="legal">Aviso legal</button><button type="button" data-legal="privacy">Privacidad y cookies</button></div>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <dialog id="project-dialog" class="project-dialog" aria-labelledby="project-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Cerrar proyecto">×</button></form>
+    <img id="project-image" alt="">
+    <div class="dialog-copy"><p class="kicker" id="project-category"></p><h2 id="project-title"></h2><p id="project-description"></p></div>
+  </dialog>
+  <dialog id="legal" class="legal-dialog" aria-labelledby="legal-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Cerrar aviso legal">×</button></form>
+    <h2 id="legal-title">Aviso legal</h2>
+    <p>El Camino es un proyecto conceptual de portfolio. Las marcas de ejemplo, las tarifas y los plazos del catálogo son ilustrativos. La página carece de pasarela de pago y de mecanismos de contratación.</p>
+    <p><strong>Identificación del titular.</strong> La versión comercial requiere incorporar el nombre o razón social, domicilio, NIF, datos registrales cuando proceda y un canal de contacto operativo.</p>
+    <p><strong>Contacto del autor.</strong> <a href="../../../index.html#contacto">FQ STUDIO</a>. Las cuentas sociales son demostrativas.</p>
+  </dialog>
+  <dialog id="privacy" class="legal-dialog" aria-labelledby="privacy-title">
+    <form method="dialog"><button class="dialog-close" aria-label="Cerrar información de privacidad">×</button></form>
+    <h2 id="privacy-title">Privacidad y cookies</h2>
+    <p>Esta maqueta utiliza archivos locales y carece de formularios, herramientas de analítica, cookies propias y almacenamiento en el navegador. Los enlaces de redes sociales remiten a la sección de demostración de la propia página.</p>
+    <p>El enlace de contacto dirige al portfolio de FQ STUDIO. El proveedor de alojamiento puede registrar datos técnicos de acceso según su configuración.</p>
+    <p>Para publicar esta maqueta como negocio deben identificarse el responsable y los proveedores, y completarse la información sobre el tratamiento de consultas y registros de acceso según los servicios que se utilicen.</p>
+  </dialog>
+</body>
+</html>
